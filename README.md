@@ -1,4 +1,4 @@
-# 静夜时钟 · full-screen-clock
+# 静夜时钟 · full-screen-clock app 安卓
 <img width="5375" height="1153" alt="image" src="https://github.com/user-attachments/assets/48f286f2-f2db-46e3-8462-7083859cd822" />
 
 > 插上电源，让屏幕安静下来。
