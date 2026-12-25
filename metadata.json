@@ -1,0 +1,6 @@
+{
+  "name": "静夜时钟",
+  "description": "极简 OLED 夜间充电横屏数字时钟，支持自动触发、自定义背景、亮度调节与平滑像素偏移防烧屏保护。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
